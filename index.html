@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ольга Белова – сайты для малого бизнеса</title>
-<meta name="description" content="Соберу готовое демо вашего сайта до разговора – вы смотрите результат, а потом решаете.">
+<meta name="description" content="Сайт под ключ от 10 000 ₽. Согласуем цену, и я бесплатно покажу первые три блока до оплаты.">
 <meta property="og:title" content="Ольга Белова – сайты для малого бизнеса">
-<meta property="og:description" content="Соберу готовое демо вашего сайта до разговора – вы смотрите результат, а потом решаете.">
+<meta property="og:description" content="Сайт под ключ от 10 000 ₽. Согласуем цену, и я бесплатно покажу первые три блока до оплаты.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="assets/case-loyolabelova-github-io-akter-demo-2-desktop.webp">
 <meta name="color-scheme" content="light">
@@ -173,6 +173,14 @@ section[id]{scroll-margin-top:84px}
   .price{padding:0 18px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.typing i{animation:none}}
+.offer{font-size:clamp(16px,1.6vw,20px);font-weight:700;margin:22px 0 0}
+.hero .lead{margin-top:12px;max-width:40ch}
+.story li b{text-transform:none;letter-spacing:0;font-size:15px;color:var(--ink)}
+#more summary{cursor:pointer;width:fit-content;margin:12px auto;padding:13px 24px;font-weight:700;border:1px solid var(--ink);border-radius:28px}
+.terms{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;margin-top:22px}
+.terms p{max-width:65ch;margin:0;color:var(--ink-2)}
+section{scroll-margin-top:84px}
+:focus-visible{outline:3px solid #3479b7;outline-offset:4px}
 </style>
 </head>
 <body>
@@ -186,39 +194,39 @@ section[id]{scroll-margin-top:84px}
     <div>
       
       <h1 id="h1"></h1>
-      <p class="lead" id="lead"></p>
-      <div class="cta" data-cta></div>
+      <p class="offer">Под ключ от 10 000 ₽ · По договору</p><p class="lead" id="lead"></p>
+      <div class="cta"><a class="btn btn-main" href="#write">Получить бесплатное демо</a></div>
       <a class="work-link" href="#works">Смотреть работы <span aria-hidden="true">↓</span></a>
     </div>
     <div class="portrait"><div class="portrait-frame"><img src="assets/olga-full.webp" alt="Ольга Белова" width="900" height="1200" fetchpriority="high"></div></div>
   </section>
 
   <section class="block" id="works">
-    <div class="block-head reveal"><div><h2>Мои работы</h2></div><p id="worksNote"></p></div>
-    <div id="cases"></div>
+    <div class="block-head reveal"><div><h2>Избранные работы</h2></div><p id="worksNote"></p></div>
+    <div id="cases"></div><details id="more"><summary>Ещё 8 работ</summary><div id="rest"></div></details>
   </section>
 
   <section class="block" id="services">
-    <div class="block-head reveal"><div><h2>Услуги и цены</h2></div><p>Точную цену назову, когда увижу задачу. Демо – бесплатно.</p></div>
-    <ul class="price reveal" id="price"></ul>
+    <div class="block-head reveal"><div><h2>Услуги и цены</h2></div><p>Оба варианта включают дизайн, тексты, подбор изображений, мобильную версию и два круга правок.</p></div>
+    <ul class="price reveal" id="price"></ul><div class="terms"><p>Публикация и подключение домена входят в цену. Отдельно вы оплачиваете сам домен и тариф Тильды, если выберете эту платформу.</p><a class="btn btn-main" href="#write">Обсудить сайт</a></div>
   </section>
 
   <section class="block" id="how">
-    <div class="block-head reveal"><div><h2>От демо до сайта на вашем адресе</h2></div></div>
+    <div class="block-head reveal"><div><h2>Как я работаю</h2></div></div>
     <ol class="steps reveal" id="steps"></ol>
   </section>
 
   <section class="final reveal" id="write">
     <div>
       
-      <h2 id="finalTitle">Покажу демо вашего сайта</h2>
-      <p>Нажмите на мессенджер – сообщение уже набрано, останется отправить. Отвечаю в течение дня.</p>
+      <h2 id="finalTitle">Обсудим ваш сайт?</h2>
+      <p>Напишите мне в MAX или оставьте заявку через бота в Telegram. Отвечу в течение дня.</p>
       <div class="cta" data-cta></div>
     </div>
     <div class="chat" aria-hidden="true">
-      <div class="who"><span id="chatAva"></span><div><span id="chatName"></span><small>в сети</small></div></div>
+      <div class="who"><span id="chatAva"></span><div><span id="chatName"></span></div></div>
       <div class="bubble" id="bubble"></div>
-      <div class="bubble-time">сейчас</div>
+      
       <div class="typing"><i></i><i></i><i></i></div>
     </div>
   </section>
@@ -227,7 +235,7 @@ section[id]{scroll-margin-top:84px}
 <footer class="wrap"><span id="foot"></span><span><a href="politika.html">Политика обработки персональных данных</a></span></footer>
 <div class="toast" id="toast" role="status"></div>
 
-<script id="data" type="application/json">{"name":"Ольга Белова","city":"","cityIn":"","photo":"assets/photo.webp","palette":"В","messengers":{"telegram":"","whatsapp":"","max":"https://max.ru/u/f9LHodD0cOLrbjxogO8OheLLTlf6VlRArX7JmaekizMPm3WUZwhI7cQMRUc","bot":"https://t.me/loyolabelova_bot"},"message":"Здравствуйте! Хочу заказать сайт. Посмотрел ваши работы на витрине – расскажите, как начать?","services":[{"title":"Сайт-одностраничник","desc":"Одностраничный сайт с кнопкой в мессенджер, два круга правок. Готовое демо – до разговора.","price":"от 10 000 ₽"},{"title":"Перенос на домен или Тильду","desc":"Подключу ваш домен или перенесу сайт в вашу Тильду.","price":"1 000 ₽"},{"title":"Доработки","desc":"Два круга правок бесплатно. Новые блоки, тексты, фото и правки готового сайта.","price":"Далее 1 000 ₽ за одну доработку"}],"cases":[{"title":"No Shame","niche":"школа актёрского мастерства и речи","city":"","url":"https://loyolabelova.github.io/akter-demo-2/","folder":"C:\\Users\\Сударыня Ольга\\Desktop\\КЛОД обучение\\akter-demo-2","kind":"demo","about":"Сайт школы актёрского мастерства: сцена, свет и запись на пробное занятие без стыда.","desktop":"assets/case-loyolabelova-github-io-akter-demo-2-desktop.webp","mobile":"assets/case-loyolabelova-github-io-akter-demo-2-mobile.webp","task":"Школе актёрского мастерства и речи нужен сайт «модно и статусно», который снимает страх новичка: стыдно прийти в группу и непонятно, будет ли результат.","did":"Собрала сайт-сцену: тёмный зал и луч света, программа по этапам, как проходит занятие по минутам и одна кнопка – запись на пробное. Демо по заказу с Kwork."},{"title":"Тёплая Петля","niche":"вязаные вещи на заказ","city":"","url":"https://loyolabelova.github.io/teplaya-petlya/","folder":"C:\\Users\\Сударыня Ольга\\Desktop\\КЛОД обучение\\Сайт-2","kind":"demo","about":"Каталог ручной работы с подбором изделий, советами по уходу и описанием заказа.","desktop":"assets/case-loyolabelova-github-io-teplaya-petlya-desktop.webp","mobile":"assets/case-loyolabelova-github-io-teplaya-petlya-mobile.webp"},{"title":"Прямой привоз","niche":"привоз авто из Азии","city":"Владивосток","url":"https://loyolabelova.github.io/avto-vladivostok-demo/","folder":"C:\\Users\\Сударыня Ольга\\Desktop\\КЛОД обучение\\avto-vladivostok-demo","kind":"demo","about":"Лендинг компании, которая возит авто из Азии: владельцы лично, проверка до покупки, цена под ключ.","desktop":"assets/case-loyolabelova-github-io-avto-vladivostok-demo-desktop.webp","mobile":"assets/case-loyolabelova-github-io-avto-vladivostok-demo-mobile.webp","task":"Компания из Владивостока возит авто из Азии. Клиенту страшно отдать крупную сумму незнакомым людям, и непонятно, сколько выйдет под ключ. Нужен лендинг, который знакомит с владельцами.","did":"Собрала лендинг вокруг владельцев: знакомство с ними, проверка машины до покупки, из чего складывается цена под ключ, узнаваемый Владивосток и одна кнопка «Рассчитать стоимость». Демо по заказу с Kwork."},{"title":"Ирина Лошкина","niche":"фотограф","city":"Москва","url":"https://loyolabelova.github.io/portfolio-fotograf/","folder":"C:\\Users\\Сударыня Ольга\\Desktop\\КЛОД обучение\\portfolio-fotograf","kind":"demo","about":"Сайт фотографа на её настоящих работах: съёмки, форматы и запись во ВКонтакте.","desktop":"assets/case-loyolabelova-github-io-portfolio-fotograf-desktop.webp","mobile":"assets/case-loyolabelova-github-io-portfolio-fotograf-mobile.webp","task":"Фотографу нужен сайт, где клиент выбирает по работам и сразу понимает, какие бывают съёмки и как записаться.","did":"Собрала сайт на настоящих работах Ирины (с её согласия): лента съёмок, форматы, обещание «на твой цвет и вкус» и запись во ВКонтакте."},{"title":"Bubble Loft","niche":"детский лофт для праздников","city":"Люберцы","url":"https://loyolabelova.github.io/bubble-loft/","folder":"C:\\Users\\Сударыня Ольга\\Desktop\\КЛОД обучение\\ohota\\cvety-38350206279-demo","kind":"demo","about":"Лендинг детского лофта с программами праздников и калькулятором.","desktop":"assets/case-loyolabelova-github-io-bubble-loft-desktop-v2.webp","mobile":"assets/case-loyolabelova-github-io-bubble-loft-mobile-v2.webp"},{"title":"Слышу","niche":"психолог","city":"","url":"https://loyolabelova.github.io/psiholog-demo/","folder":"C:\\Users\\Сударыня Ольга\\Desktop\\КЛОД обучение\\psiholog-demo","kind":"demo","about":"Сайт психолога: первая встреча без обязательств, формат и цена до начала.","desktop":"assets/case-loyolabelova-github-io-psiholog-demo-desktop.webp","mobile":"assets/case-loyolabelova-github-io-psiholog-demo-mobile.webp"},{"title":"Артём Лисков","niche":"тату-студия","city":"Раменское","url":"https://loyolabelova.github.io/liskov-tattoo-ramenskoe-kino/","folder":"C:\\Users\\Сударыня Ольга\\Desktop\\КЛОД обучение\\ohota\\parikmaher-141899443838-demo-kino","kind":"demo","about":"Кинематографичная версия сайта тату-мастера с галереей работ.","desktop":"assets/case-loyolabelova-github-io-liskov-tattoo-ramenskoe-kino-desktop.webp","mobile":"assets/case-loyolabelova-github-io-liskov-tattoo-ramenskoe-kino-mobile.webp"},{"title":"Инна Безуглова","niche":"ламинирование ресниц и уход за волосами","city":"Люберцы","url":"https://loyolabelova.github.io/innalami-demo/","folder":"C:\\Users\\Сударыня Ольга\\Desktop\\КЛОД обучение\\innalami-demo","kind":"demo","about":"Сайт мастера: ресницы и волосы, прайс и запись в сообщения ВКонтакте.","desktop":"assets/case-loyolabelova-github-io-innalami-demo-desktop.webp","mobile":"assets/case-loyolabelova-github-io-innalami-demo-mobile.webp"},{"title":"4 Сезона","niche":"шиномонтаж","city":"Раменское","url":"https://loyolabelova.github.io/4-sezona-ramenskoe/","folder":"C:\\Users\\Сударыня Ольга\\Desktop\\КЛОД обучение\\ohota\\shinomontazh-71757024672-demo","kind":"demo","about":"Лендинг шиномонтажа с услугами и записью на удобное время.","desktop":"assets/case-loyolabelova-github-io-4-sezona-ramenskoe-desktop-v2.webp","mobile":"assets/case-loyolabelova-github-io-4-sezona-ramenskoe-mobile-v2.webp"},{"title":"НУ, Купи","niche":"воздушные шары и подарки","city":"Люберцы","url":"https://loyolabelova.github.io/nu-kupi/","folder":"C:\\Users\\Сударыня Ольга\\Desktop\\КЛОД обучение\\ohota\\cvety-112178575468-demo","kind":"demo","about":"Яркий каталог шаров и подарков с калькулятором заказа.","desktop":"assets/case-loyolabelova-github-io-nu-kupi-desktop-v2.webp","mobile":"assets/case-loyolabelova-github-io-nu-kupi-mobile-v2.webp"},{"title":"Alina Malina","niche":"студия красоты","city":"Владимир","url":"https://loyolabelova.github.io/alina-malina-vladimir/","folder":"C:\\Users\\Сударыня Ольга\\Desktop\\КЛОД обучение\\ohota\\parikmaher-131153692363-demo","kind":"demo","about":"Сайт студии красоты с рукописной типографикой, услугами и записью.","desktop":"assets/case-loyolabelova-github-io-alina-malina-vladimir-desktop-v2.webp","mobile":"assets/case-loyolabelova-github-io-alina-malina-vladimir-mobile-v2.webp"}],"legal":{"status":"самозанятый","fio":"Белова Ольга Алексеевна","inn":"502728682437","ogrnip":"","email":"marketing.loyolabelova@yandex.ru"},"policyFile":"politika.html"}</script>
+<script id="data" type="application/json">{"name":"Ольга Белова","city":"","cityIn":"","photo":"assets/photo.webp","palette":"В","messengers":{"telegram":"","whatsapp":"","max":"https://max.ru/u/f9LHodD0cOLrbjxogO8OheLLTlf6VlRArX7JmaekizMPm3WUZwhI7cQMRUc","bot":"https://t.me/loyolabelova_bot"},"message":"Ольга, здравствуйте! Хочу обсудить сайт и получить бесплатное демо. Что вам рассказать о моём бизнесе?","services":[{"title":"Старт","desc":"До 5 блоков. Покажем услуги, цены, примеры работ и добавим кнопку для записи в мессенджере.","price":"10 000 ₽"},{"title":"Бизнес","desc":"До 10 блоков. По задаче добавлю каталог, калькулятор, квиз или онлайн-запись. Состав функций согласуем до начала работы.","price":"15 000 ₽"}],"cases":[{"title":"No Shame","niche":"школа актёрского мастерства и речи","city":"","url":"https://loyolabelova.github.io/akter-demo-2/","kind":"demo","about":"Сайт школы актёрского мастерства: сцена, свет и запись на пробное занятие без стыда.","desktop":"assets/case-loyolabelova-github-io-akter-demo-2-desktop.webp","mobile":"assets/case-loyolabelova-github-io-akter-demo-2-mobile.webp","task":"Помочь новичку решиться на пробное занятие.","did":"Показала программу по этапам, познакомила с педагогом и добавила запись на пробное занятие."},{"title":"Тёплая Петля","niche":"вязаные вещи на заказ","city":"","url":"https://loyolabelova.github.io/teplaya-petlya/","kind":"demo","about":"Каталог ручной работы с подбором изделий, советами по уходу и описанием заказа.","desktop":"assets/case-loyolabelova-github-io-teplaya-petlya-desktop.webp","mobile":"assets/case-loyolabelova-github-io-teplaya-petlya-mobile.webp","task":"Помочь выбрать вязаную вещь и обсудить заказ с мастером.","did":"Собрала изделия в каталог, добавила советы по уходу и кнопку для связи с мастерицей."},{"title":"Bubble Loft","niche":"детский лофт для праздников","city":"Люберцы","url":"https://loyolabelova.github.io/bubble-loft/","kind":"demo","about":"Лендинг детского лофта с программами праздников и калькулятором.","desktop":"assets/case-loyolabelova-github-io-bubble-loft-desktop-v2.webp","mobile":"assets/case-loyolabelova-github-io-bubble-loft-mobile-v2.webp","task":"Помочь родителям спланировать бюджет детского праздника.","did":"Разместила программы праздников и калькулятор на одной странице. Родители могут сравнить варианты и рассчитать стоимость."},{"title":"Прямой привоз","niche":"привоз авто из Азии","city":"Владивосток","url":"https://loyolabelova.github.io/avto-vladivostok-demo/","kind":"demo","about":"Лендинг компании, которая возит авто из Азии: владельцы лично, проверка до покупки, цена под ключ.","desktop":"assets/case-loyolabelova-github-io-avto-vladivostok-demo-desktop.webp","mobile":"assets/case-loyolabelova-github-io-avto-vladivostok-demo-mobile.webp","task":"Помочь покупателю понять, как проходит заказ машины из Азии.","did":"Показала, кто отвечает за привоз, как проверяют машину и что входит в итоговую цену."},{"title":"Ирина Лошкина","niche":"фотограф","city":"Москва","url":"https://loyolabelova.github.io/portfolio-fotograf/","kind":"demo","about":"Сайт фотографа на её настоящих работах: съёмки, форматы и запись во ВКонтакте.","desktop":"assets/case-loyolabelova-github-io-portfolio-fotograf-desktop.webp","mobile":"assets/case-loyolabelova-github-io-portfolio-fotograf-mobile.webp","task":"Помочь выбрать формат съёмки.","did":"Собрала портфолио, цены и варианты съёмок со ссылкой для записи во ВКонтакте."},{"title":"Слышу","niche":"психолог","city":"","url":"https://loyolabelova.github.io/psiholog-demo/","kind":"demo","about":"Сайт психолога: первая встреча без обязательств, формат и цена до начала.","desktop":"assets/case-loyolabelova-github-io-psiholog-demo-desktop.webp","mobile":"assets/case-loyolabelova-github-io-psiholog-demo-mobile.webp","task":"Снять неопределённость перед первой встречей с психологом.","did":"Объяснила, как проходит знакомство, сколько стоит консультация и какие форматы доступны."},{"title":"Артём Лисков","niche":"тату-студия","city":"Раменское","url":"https://loyolabelova.github.io/liskov-tattoo-ramenskoe-kino/","kind":"demo","about":"Кинематографичная версия сайта тату-мастера с галереей работ.","desktop":"assets/case-loyolabelova-github-io-liskov-tattoo-ramenskoe-kino-desktop.webp","mobile":"assets/case-loyolabelova-github-io-liskov-tattoo-ramenskoe-kino-mobile.webp","task":"Помочь выбрать тату-мастера по стилю.","did":"Вывела на первый план галерею, чтобы посетители могли рассмотреть детали работ."},{"title":"Инна Безуглова","niche":"ламинирование ресниц и уход за волосами","city":"Люберцы","url":"https://loyolabelova.github.io/innalami-demo/","kind":"demo","about":"Сайт мастера: ресницы и волосы, прайс и запись в сообщения ВКонтакте.","desktop":"assets/case-loyolabelova-github-io-innalami-demo-desktop.webp","mobile":"assets/case-loyolabelova-github-io-innalami-demo-mobile.webp","task":"Упростить запись на процедуру.","did":"Сгруппировала услуги по направлениям, добавила цены и переход в сообщения ВКонтакте."},{"title":"4 Сезона","niche":"шиномонтаж","city":"Раменское","url":"https://loyolabelova.github.io/4-sezona-ramenskoe/","kind":"demo","about":"Лендинг шиномонтажа с услугами и записью на удобное время.","desktop":"assets/case-loyolabelova-github-io-4-sezona-ramenskoe-desktop-v2.webp","mobile":"assets/case-loyolabelova-github-io-4-sezona-ramenskoe-mobile-v2.webp","task":"Сократить путь от выбора услуги до визита на шиномонтаж.","did":"Собрала услуги на одной странице и добавила запись на удобное время."},{"title":"НУ, Купи","niche":"воздушные шары и подарки","city":"Люберцы","url":"https://loyolabelova.github.io/nu-kupi/","kind":"demo","about":"Яркий каталог шаров и подарков с калькулятором заказа.","desktop":"assets/case-loyolabelova-github-io-nu-kupi-desktop-v2.webp","mobile":"assets/case-loyolabelova-github-io-nu-kupi-mobile-v2.webp","task":"Помочь подобрать подарок в пределах бюджета.","did":"Объединила каталог шаров и подарков с калькулятором заказа."},{"title":"Alina Malina","niche":"студия красоты","city":"Владимир","url":"https://loyolabelova.github.io/alina-malina-vladimir/","kind":"demo","about":"Сайт студии красоты с рукописной типографикой, услугами и записью.","desktop":"assets/case-loyolabelova-github-io-alina-malina-vladimir-desktop-v2.webp","mobile":"assets/case-loyolabelova-github-io-alina-malina-vladimir-mobile-v2.webp","task":"Помочь клиенту выбрать процедуру и записаться в студию.","did":"Собрала услуги студии и добавила переход к записи."}],"legal":{"status":"самозанятый","fio":"Белова Ольга Алексеевна","inn":"502728682437","ogrnip":"","email":"marketing.loyolabelova@yandex.ru"},"policyFile":"politika.html","lead":"Обсудим задачу и согласуем цену. До оплаты я бесплатно покажу первые три блока вашего сайта.","steps":[["Обсуждаем задачу","Пришлите ссылку на вашу страницу или расскажите о бизнесе. Предложу структуру и согласую с вами цену."],["Показываю демо","Бесплатно подготовлю первые три блока. Вы посмотрите, как выглядит сайт, и решите, продолжать ли работу."],["Собираю сайт","Заключим договор. Подготовлю тексты, подберу изображения, соберу страницу и внесу ваши правки. После оплаты пришлю чек."],["Публикую","Подключу домен, проверю кнопки и отправлю ссылку. Её можно разместить на Картах и в соцсетях."]]}</script>
 <script>
 (() => {
   const D = JSON.parse(document.getElementById('data').textContent);
@@ -238,7 +246,7 @@ section[id]{scroll-margin-top:84px}
 
   $('brandName').textContent = D.name;
   $('h1').innerHTML = D.h1 || `Сайты для <em>малого бизнеса</em>${D.city ? ` в <em>${esc(D.cityIn || D.city)}</em>` : ''}`;
-  $('lead').textContent = D.lead || 'Соберу готовое демо вашего сайта до разговора – вы смотрите результат, а потом решаете.';
+  $('lead').textContent = D.lead || 'Сайт под ключ от 10 000 ₽. Согласуем цену, и я бесплатно покажу первые три блока до оплаты.';
   $('chatAva').innerHTML = ava; $('chatName').textContent = D.name;
   $('bubble').textContent = D.message;
   $('foot').textContent = `© ${new Date().getFullYear()} ${D.name}${D.city ? ', ' + D.city : ''}`;
@@ -247,7 +255,7 @@ section[id]{scroll-margin-top:84px}
   const real = cases.filter((c) => c.kind === 'real').length;
   const kinds = new Set(cases.map((c) => c.kind || 'demo'));
   if (kinds.size > 1) $('worksNote').textContent = [kinds.has('real') && '«Реальный заказ» – за сайт заплатил владелец', kinds.has('study') && '«Учебный кейс» – задача из обучения', kinds.has('demo') && '«Демо-проект» – сайт, собранный на пробу'].filter(Boolean).join('. ') + '.';
-  else $('worksNote').textContent = real && real < cases.length ? '«Реальный заказ» – сайт, за который заплатил владелец. «Демо-проект» – собранный на пробу, «Учебный кейс» – задача из обучения.' : real ? 'Все работы – реальные заказы.' : 'Демо-проекты: так выглядят сайты, которые я собираю для бизнесов.';
+  else $('worksNote').textContent = real && real < cases.length ? '«Реальный заказ» – сайт, за который заплатил владелец. «Демо-проект» – собранный на пробу, «Учебный кейс» – задача из обучения.' : real ? 'Все работы – реальные заказы.' : 'В каждом демо можно открыть сайт и попробовать его в деле.';
 
   // мессенджеры: ссылка с готовым текстом; для MAX текст копируется в буфер
   const msg = D.message || 'Здравствуйте! Хочу заказать сайт.';
@@ -261,9 +269,9 @@ section[id]{scroll-margin-top:84px}
   const links = [];
   if (M.telegram) links.push({ k: 'telegram', label: 'Telegram', href: `https://t.me/${String(M.telegram).replace(/^@|https?:\/\/t\.me\//g, '')}?text=${enc}` });
   if (M.whatsapp) links.push({ k: 'whatsapp', label: 'WhatsApp', href: `https://wa.me/${String(M.whatsapp).replace(/\D/g, '')}?text=${enc}` });
-  if (M.max) links.push({ k: 'max', label: 'MAX', href: M.max, copy: true });
+  if (M.max) links.push({ k: 'max', label: 'Написать в MAX', href: M.max, copy: true });
   // бот-продавец: работы, цены и бриф круглые сутки (скилл «Бот-продавец»)
-  if (M.bot) links.push({ k: 'telegram', label: 'Бот: работы и заявка', href: M.bot.startsWith('http') ? M.bot : `https://t.me/${M.bot.replace(/^@/, '')}` });
+  if (M.bot) links.push({ k: 'telegram', label: 'Заявка в Telegram', href: M.bot.startsWith('http') ? M.bot : `https://t.me/${M.bot.replace(/^@/, '')}` });
   const ctaHtml = links.map((l, i) => `<a class="btn ${i === 0 ? 'btn-main' : 'btn-ghost'}" href="${esc(l.href)}" target="_blank" rel="noopener" ${l.copy ? 'data-copy' : ''}>${ico[l.k]}${l.label}</a>`).join('') || '<span>Добавьте мессенджер: «добавь в витрину Telegram …»</span>';
   document.querySelectorAll('[data-cta]').forEach((el) => { el.innerHTML = ctaHtml; });
   const toast = (t) => { const el = $('toast'); el.textContent = t; el.classList.add('show'); setTimeout(() => el.classList.remove('show'), 3200); };
@@ -274,7 +282,7 @@ section[id]{scroll-margin-top:84px}
 
   // живой телефон
   const phone = (c, dur) => `<div class="phone" style="--dur:${dur}s"><div class="notch"></div><div class="screen">${c.mobile ? `<img src="${esc(c.mobile)}" alt="Сайт ${esc(c.title)} на телефоне" loading="lazy" data-shift>` : ''}</div></div>`;
-  const story = (c) => [['Задача', c.task], ['Что сделал', c.did], ['Результат', c.result]].filter(([, v]) => v).map(([k, v]) => `<li><b>${k}</b><span>${esc(v)}</span></li>`).join('');
+  const story = (c) => [['Задача', c.task], ['Решение', c.did], ['Результат', c.result]].filter(([, v]) => v).map(([k, v]) => `<li><b>${k}</b><span>${esc(v)}</span></li>`).join('');
   $('cases').innerHTML = cases.map((c, i) => `
     <article class="case reveal">
       <div class="devices${c.desktop ? '' : ' solo'}">
@@ -290,13 +298,17 @@ section[id]{scroll-margin-top:84px}
       </div>
     </article>`).join('') || '<p style="color:var(--ink-3)">Работы появятся здесь.</p>';
 
+  const rest = $('rest');
+  rest.append(...Array.from($('cases').children).slice(3));
+  const summary = $('more').querySelector('summary');
+  const label = 'Ещё ' + rest.childElementCount + ' работ';
+  summary.textContent = label;
+  $('more').ontoggle = () => {
+    summary.textContent = $('more').open ? 'Свернуть дополнительные работы' : label;
+    if ($('more').open) rest.querySelectorAll('[data-shift]').forEach(fit);
+  };
   $('price').innerHTML = (D.services || []).map((s) => `<li><h3>${esc(s.title)}</h3><p>${esc(s.desc || '')}</p><span class="sum">${esc(s.price || 'по запросу')}</span></li>`).join('');
-  $('steps').innerHTML = (D.steps || [
-    ['Демо до оплаты', 'Собираю демо вашего сайта по карточке на Картах или вашему описанию.'],
-    ['Правки словами', 'Говорите, что поменять, – меняю в тот же день.'],
-    ['Ваш адрес', 'Переношу сайт на ваш домен или в вашу Тильду.'],
-    ['Готово', 'Сайт работает и приводит заявки. Остаюсь на связи.']
-  ]).map(([t, p]) => `<li><h3>${esc(t)}</h3><p>${esc(p)}</p></li>`).join('');
+  $('steps').innerHTML = (D.steps).map(([t, p]) => `<li><h3>${esc(t)}</h3><p>${esc(p)}</p></li>`).join('');
 
   // сдвиг прокрутки внутри телефона = высота скриншота минус экран
   const fit = (img) => { const s = img.parentElement; const h = img.getBoundingClientRect().height, sh = s.getBoundingClientRect().height; if (h > sh) img.style.setProperty('--shift', `${-((h - sh) / h) * 100}%`); };
